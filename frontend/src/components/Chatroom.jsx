@@ -13,7 +13,7 @@ export default function Chatroom() {
 
 
   return (
-    <div className="main-container flex flex-col justify-center items-center h-screen p-4 bg-purple-100 font-sans font-bold text-6xl text-purple-900">
+    <div className="main-container">
         <h1>Chatroom</h1>
         <div className="messages-container flex flex-col items-start h-3/4 w-3/4 bg-white border border-gray-300 rounded-lg p-4 overflow-y-auto">
             {messages.map((msg, index) => (
@@ -28,6 +28,10 @@ export default function Chatroom() {
             <input 
                 className="border border-gray-300 rounded-lg px-4 py-2 w-full text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
                 type="text" placeholder="Type your message..." 
+                autoFocus
+                autoCorrect="on"
+                autoCapitalize="sentences"
+                spellCheck="true"
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 onKeyDown={(e) => {

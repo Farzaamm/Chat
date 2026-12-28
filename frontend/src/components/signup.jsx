@@ -1,4 +1,5 @@
 // import React from 'react'
+import { Link } from "react-router-dom";
 
 const signup = () => {
   return (
@@ -18,12 +19,11 @@ const signup = () => {
                 type="password" placeholder="Confirm Password" />
             </form>
             <button
-                className="px-4 py-2 bg-purple-500 text-white text-sm font-bold rounded hover:bg-purple-600 transition duration-300"
-            >
+                className="px-4 py-2 bg-purple-500 text-white text-sm font-bold rounded hover:bg-purple-600 transition duration-300">
                 Sign Up
             </button> 
         </div>
-        <p className="mt-4 text-sm text-gray-500">Already have an account? <a href="/" className="text-purple-500 hover:underline">Login</a></p>
+        <p className="mt-4 text-sm text-gray-500">Already have an account? <Link to="/" className="text-purple-500 hover:underline">Login</Link></p>
         </div>
     </div>
   )

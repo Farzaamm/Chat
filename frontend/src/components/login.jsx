@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 
 const Login = () => {
   return (
@@ -18,7 +19,9 @@ const Login = () => {
         </button>
         <hr className="w-full h-0 border-t border-gray-300 mt-4" />
         <div className="flex flex-col justify-center items-center mt-2">
-          <p className="mt-4 text-sm text-gray-500">Don't have an account? <a href="/signup" className="text-purple-500 hover:underline">Sign Up</a></p>
+          <p className="mt-4 text-sm text-gray-500">Don't have an account? 
+            <Link to="/signup" className="text-purple-500 hover:underline">Sign Up</Link>
+          </p>
           
         </div>
     </div>
