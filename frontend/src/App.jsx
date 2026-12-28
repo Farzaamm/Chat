@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       {!authorized ? (
-        <div className="flex flex-col justify-center items-center h-screen p-4 bg-purple-100 font-sans font-bold text-6xl text-purple-900">
+        <div className="main-container">
           <h1>Chat App</h1>
           <Login />
           <button 

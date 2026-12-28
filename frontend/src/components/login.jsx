@@ -1,9 +1,9 @@
 
 const Login = () => {
   return (
-    <div className="main-container flex flex-col justify-center items-center h-screen p-4 bg-white font-sans font-bold text-4xl text-purple-900 rounded-lg shadow-md m-4">
+    <div className="form-container">
       <h1>Login</h1>
-      <form className="flex flex-col justify-center items-center w-3/4 mt-4">
+      <form className="flex flex-col justify-center items-center mt-4">
         <input 
           className="border border-gray-300 rounded-lg px-4 py-2 w-full text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent mb-4"
           type="text" placeholder="Username" />
@@ -16,7 +16,11 @@ const Login = () => {
         >
           Login
         </button>
-        <p className="mt-4 text-sm text-gray-500">Don't have an account? <a href="#" className="text-blue-900 font-bold hover:underline">Sign up</a></p>
+        <hr className="w-full h-0 border-t border-gray-300 mt-4" />
+        <div className="flex flex-col justify-center items-center mt-2">
+          <p className="mt-4 text-sm text-gray-500">Don't have an account? <a href="/signup" className="text-purple-500 hover:underline">Sign Up</a></p>
+          
+        </div>
     </div>
   )
 }

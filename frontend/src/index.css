@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.main-container {
+  @apply flex flex-col justify-center items-center h-screen p-4 bg-purple-100 font-sans font-bold text-6xl text-purple-900;
+}
+
+.form-container {
+     @apply flex flex-col justify-between items-center h-screen p-6 bg-white font-sans font-bold text-4xl text-purple-900 rounded-xl shadow-md m-4
+}
