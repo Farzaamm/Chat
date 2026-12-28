@@ -1,5 +1,6 @@
 // import React from 'react'
 import { useState, useRef, useEffect } from 'react'
+import Message from './Message'
 
 export default function Chatroom() {
   const [message, setMessage] = useState('');
@@ -12,21 +13,15 @@ export default function Chatroom() {
 
 
   return (
-    <div className="flex flex-col justify-center items-center h-screen p-4 bg-purple-100 font-sans font-bold text-6xl text-purple-900">
+    <div className="main-container flex flex-col justify-center items-center h-screen p-4 bg-purple-100 font-sans font-bold text-6xl text-purple-900">
         <h1>Chatroom</h1>
-        <div className="flex flex-col justify-start items-center h-3/4 w-3/4 bg-white border border-gray-300 rounded-lg p-4 overflow-y-auto">
-            {messages.length > 0 ? (
-                messages.map((msg, index) => (
-                    <div className="flex justify-start items-center w-full mb-2">
-                        <img src="/path/to/user/avatar.jpg" alt="User Avatar" className="w-10 h-10 rounded-full mr-2" />
-                        <div className="bg-purple-500 text-white text-lg px-4 py-2 rounded-lg max-w-3/4 break-words" key={index}>
-                            {msg}
-                        </div>
-                    </div>
-                ))
-            ) : (
-                <p className="text-gray-500 text-lg">No messages yet.</p>
-            )}
+        <div className="messages-container flex flex-col items-start h-3/4 w-3/4 bg-white border border-gray-300 rounded-lg p-4 overflow-y-auto">
+            {messages.map((msg, index) => (
+                <Message 
+                    key={index} 
+                    text={msg} 
+                    timeStamp={new Date()} />
+            ))}
             <div ref={messagesEndRef} />
         </div>
         <div className="flex justify-center items-center w-3/4 mt-4">
